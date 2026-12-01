@@ -7,7 +7,7 @@ Client web réalisé pour le [TP16 du cours Architecture Microservices](https://
 - Créer un compte courant ou épargne et consulter son solde, sa date d'ouverture et ses détails.
 - Effectuer un dépôt ou un retrait sur un compte, avec validation du montant et du solde disponible.
 - Consulter toutes les transactions ou filtrer celles d'un compte.
-- Voir les statistiques de solde, de dépôts et de retraits.
+- Voir les statistiques de solde, de dépôts et de retraits
 - Actualiser les listes et afficher les erreurs de connexion ou de validation.
 
 ## Démarrage
